@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>abqory - Software Engineer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+</head>
+<body class="bg-[#040d1e] text-white font-poppins overflow-x-hidden">
+
+  <div class="stars-container" id="stars"></div>
+
+  <nav class="fixed top-0 left-0 w-full z-50 px-8 py-5 flex justify-between items-center navbar-blur">
+    <div class="logo text-xl font-bold">
+      <span class="text-[#4a7cff]">abq</span><span class="text-white">ory</span>
+    </div>
+    <ul class="hidden md:flex gap-8 text-sm font-medium">
+      <li><a href="#home" class="nav-link hover:text-[#4a7cff] transition-colors duration-300">home</a></li>
+      <li><a href="#about" class="nav-link hover:text-[#4a7cff] transition-colors duration-300">about</a></li>
+      <li><a href="#skills" class="nav-link hover:text-[#4a7cff] transition-colors duration-300">skills</a></li>
+      <li><a href="#project" class="nav-link hover:text-[#4a7cff] transition-colors duration-300">project</a></li>
+      <li><a href="#contact" class="nav-link hover:text-[#4a7cff] transition-colors duration-300">contact</a></li>
+    </ul>
+
+    <button id="hamburger" class="md:hidden flex flex-col gap-1.5 cursor-pointer z-50">
+      <span class="block w-6 h-0.5 bg-white transition-all duration-300"></span>
+      <span class="block w-6 h-0.5 bg-white transition-all duration-300"></span>
+      <span class="block w-6 h-0.5 bg-white transition-all duration-300"></span>
+    </button>
+    <div id="mobile-menu" class="hidden fixed inset-0 bg-[#040d1e]/95 flex-col items-center justify-center gap-8 text-lg font-medium">
+      <a href="#home" class="mobile-link hover:text-[#4a7cff] transition-colors">home</a>
+      <a href="#about" class="mobile-link hover:text-[#4a7cff] transition-colors">about</a>
+      <a href="#skills" class="mobile-link hover:text-[#4a7cff] transition-colors">skills</a>
+      <a href="#project" class="mobile-link hover:text-[#4a7cff] transition-colors">project</a>
+      <a href="#contact" class="mobile-link hover:text-[#4a7cff] transition-colors">contact</a>
+    </div>
+  </nav>
+
+  <section id="home" class="min-h-screen flex flex-col justify-center px-8 md:px-16 lg:px-24 pt-20">
+    <div class="max-w-4xl">
+      <p class="text-lg mb-3 hero-animate" style="animation-delay:0.1s">Hello There 👋</p>
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-2 hero-animate" style="animation-delay:0.3s">
+        Im Achmad Abqory Afif
+      </h1>
+      <h2 class="text-4xl md:text-6xl font-extrabold hero-animate" style="animation-delay:0.5s">
+        Im a <span class="text-[#2563ff] typing-text" id="typed-text"></span><span class="cursor-blink">|</span>
+      </h2>
+      <div class="mt-10 hero-animate" style="animation-delay:0.7s">
+        <a href="#project" class="btn-primary px-8 py-3 rounded font-semibold text-sm inline-block">My Project</a>
+      </div>
+    </div>
+  </section>
+
+<section id="about" class="min-h-screen flex flex-col items-center justify-center px-8 py-20">
+    <h2 class="text-4xl md:text-5xl font-bold mb-3 section-title">About Me</h2>
+    <div class="w-16 h-1 bg-white mb-16 rounded"></div>
+    <div class="flex flex-col md:flex-row items-center gap-12 max-w-6xl w-full">
+      <div class="flex-shrink-0">
+        <div class="w-80 h-[450px] md:w-[400px] md:h-[550px] bg-gray-200/20 rounded-2xl border border-white/10 photo-card overflow-hidden">
+          <img src="img/foto-kamu.jpg" alt="" class="w-full h-full object-cover">
+        </div>
+      </div>
+      <div class="text-2xl md:text-3xl leading-relaxed max-w-2xl about-text">
+        <p class="mb-6">Perkenalkan nama saya <strong>Achmad Abqory Afif</strong>.</p>
+        <p class="mb-6">Saya siswa dari sekolah <strong>SMKN 1 PURWOSARI</strong></p>
+        <p class="mb-6">Saya mengikuti bidang Rekayasa perangkat.</p>
+        <p>
+          Saya berfokus untuk menciptakan pengalaman digital yang menarik dan berusaha untuk mencari solusi terbaik dalam mengerjakan setiap project.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS / WHAT I DO SECTION -->
+  <section id="skills" class="min-h-screen flex flex-col items-center justify-center px-8 py-20">
+    <h2 class="text-4xl md:text-5xl font-bold mb-16 section-title-cyan">What I Do</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl w-full">
+
+      <!-- Card 1 -->
+      <div class="skill-card p-8 rounded-2xl">
+        <div class="flex items-center gap-3 mb-5">
+          <span class="text-3xl">🖥️</span>
+          <h3 class="text-xl font-bold">Web design</h3>
+        </div>
+        <p class="text-sm text-white/70 leading-relaxed">
+          I design intuitive and meaningful digital experiences that strike a perfect balance between visual aesthetics and technical functionality. By employing a user-centered design approach, I ensure every interaction is natural, responsive, and purposefully crafted to provide maximum comfort and clarity for every visitor.
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="skill-card p-8 rounded-2xl">
+        <div class="flex items-center gap-3 mb-5">
+          <span class="text-3xl">💻</span>
+          <h3 class="text-xl font-bold">Web Development</h3>
+        </div>
+        <p class="text-sm text-white/70 leading-relaxed">
+          I build high-performance web applications with a focus on speed, security, and scalability. By leveraging modern frameworks and clean coding practices, I transform complex designs into seamless digital solutions that are fully responsive and optimized for a flawless user experience across a wide range of devices.
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="skill-card p-8 rounded-2xl">
+        <div class="flex items-center gap-3 mb-5">
+          <span class="text-3xl">🎨</span>
+          <h3 class="text-xl font-bold">UI/UX DESIGN</h3>
+        </div>
+        <p class="text-sm text-white/70 leading-relaxed">
+          I craft intuitive and meaningful digital experiences by striking a perfect balance between visual aesthetics and technical functionality. By employing a user-centered design approach, I ensure that every interaction feels natural, purposeful, and accessible, creating a seamless journey that guides users effortlessly toward their goals.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROJECT SECTION -->
+  <section id="project" class="min-h-screen flex flex-col items-center justify-center px-8 py-20">
+    <h2 class="text-4xl md:text-5xl font-bold mb-16 section-title-cyan">My Project</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl w-full">
+
+      <!-- Project 1 - TRY Gaming Store -->
+      <div class="project-card rounded-2xl overflow-hidden cursor-pointer group">
+        <div class="relative h-60 overflow-hidden">
+          <img src="img/top_up.png" alt="TRY Gaming Store" class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+          <div class="project-overlay absolute inset-0 bg-[#2563ff]/30 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+            <span class="text-white font-semibold text-sm bg-[#2563ff] px-4 py-2 rounded-full">View Project</span>
+          </div>
+        </div>
+        <div class="p-4 bg-[#071020]">
+          <h3 class="font-bold text-sm">TRY Gaming Store</h3>
+          <p class="text-xs text-white/50 mt-1">Web top-up game platform</p>
+        </div>
+      </div>
+
+      <!-- Project 2 - Learning Platform -->
+      <div class="project-card rounded-2xl overflow-hidden cursor-pointer group">
+        <div class="relative h-60 overflow-hidden">
+          <img src="img/sign_up.png" alt="Learning Platform" class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+          <div class="project-overlay absolute inset-0 bg-[#2563ff]/30 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+            <span class="text-white font-semibold text-sm bg-[#2563ff] px-4 py-2 rounded-full">View Project</span>
+          </div>
+        </div>
+        <div class="p-4 bg-[#071020]">
+          <h3 class="font-bold text-sm">Learning Platform</h3>
+          <p class="text-xs text-white/50 mt-1">E-learning web application</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="min-h-screen flex items-center justify-center px-8 py-20">
+    <div class="contact-card w-full max-w-4xl rounded-3xl p-10 md:p-16 flex flex-col md:flex-row gap-12">
+      <!-- Left -->
+      <div class="flex-1">
+        <h2 class="text-4xl font-extrabold mb-4" style="font-family:'Syne',sans-serif;">Contact Me</h2>
+        <p class="text-white/60 text-sm leading-relaxed mb-8">
+          If you are interested in the website or want to collaborate, please send the form on the side, or contact me via email, I will reply.
+        </p>
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-xl bg-[#0d2040] border border-cyan-400/30 flex items-center justify-center">
+            <span class="text-cyan-400 text-xl">@</span>
+          </div>
+          <span class="text-sm text-white/80">testingmailgma@gmail.com</span>
+        </div>
+      </div>
+      <!-- Right Form -->
+      <div class="flex-1 flex flex-col gap-3">
+        <div class="flex gap-3">
+          <input type="text" placeholder="First Name" class="contact-input flex-1 rounded-lg px-4 py-3 text-sm outline-none" />
+          <input type="text" placeholder="Last Name" class="contact-input flex-1 rounded-lg px-4 py-3 text-sm outline-none" />
+        </div>
+        <input type="email" placeholder="Email Address" class="contact-input rounded-lg px-4 py-3 text-sm outline-none" />
+        <textarea placeholder="what do you want to convey?" rows="5" class="contact-input rounded-lg px-4 py-3 text-sm outline-none resize-none"></textarea>
+        <button class="send-btn rounded-lg py-3 font-bold text-sm mt-1">Send Message</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-6 text-white/30 text-xs">
+    © 2026 abqory afif. All rights reserved.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
